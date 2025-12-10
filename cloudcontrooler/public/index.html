@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>LED Flash Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>ESP32 LED Flash Control</h1>
+
+  <div id="delayDisplay">Delay: -- ms</div>
+
+  <div class="controls">
+    <button id="minusBtn">–</button>
+
+    <input type="range" id="delaySlider" min="500" max="5000" step="100">
+
+    <button id="plusBtn">+</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
